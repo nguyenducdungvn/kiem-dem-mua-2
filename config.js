@@ -28,12 +28,12 @@ window.GAME_CONFIG = {
     message: 'Nếu câu chuyện này làm bạn thức khuya thêm một chút, mời mình một ly cà phê để mình viết tiếp các tập sau nhé.',
     links: [],
     bank: {
-      name: 'BIDV · Ngân hàng TMCP Đầu tư và Phát triển Việt Nam',
-      number: '3210256468',
+      name: 'SHB · Ngân hàng TMCP Sài Gòn – Hà Nội',
+      number: '0983041223',
       owner: 'NGUYEN DUC DUNG',
       note: 'cafe kiem dem'
     },
-    qr: 'images/qr-cafe-bidv.jpg'
+    qr: 'images/qr-cafe-shb.jpg'
   },
 
   /* ---------- Mùa 2 ---------- */
