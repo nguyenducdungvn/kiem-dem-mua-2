@@ -165,6 +165,6 @@ Mỗi tập có 2–3 màn, chơi khoảng 30–40 phút, có 8–10 kết thúc
    - mỗi tập kèm phiếu thảo luận về kỹ năng đọc hồ sơ, kiểm chứng thông tin và trung thực nghề nghiệp;
    - bản nội bộ cho ngành trắc địa và giải phóng mặt bằng.
 5. **Bền vững:**
-   - giữ nút mời cà phê;
+   - giữ nút mời một người bạn cùng đọc;
    - cân nhắc in kịch bản Mùa 1 thành sách điện tử;
    - xem Cloudflare Analytics sau 2 tuần để biết người chơi bỏ ở đâu, rồi chỉnh nhịp độ tập sau theo đó.

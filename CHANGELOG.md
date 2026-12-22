@@ -1,5 +1,8 @@
 # Nhật ký phiên bản
 
+## 22/12/2026
+- Bỏ phần mời cà phê và thông tin tài khoản, thay bằng lời mời chia sẻ cho một người bạn quan tâm.
+
 ## v2.1.0-alpha.1 · 25/11/2026 · Tập 2 · Chợ Sớm · Màn 1
 **Màn 1 · Sổ nợ** (22:00 – 01:00), chơi thử tại `?tap=2` (menu mùa vẫn ghi “Sắp ra mắt”)
 - Mở tập ở phòng hồ sơ Trung tâm: bản chụp sổ nợ có một dòng mực tím. Câu thoại đổi theo kết cuối Tập 1 bạn đã mở.

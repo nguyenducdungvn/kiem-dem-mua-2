@@ -24,18 +24,6 @@ window.GAME_CONFIG = {
     ]
   },
 
-  coffee: {
-    message: 'Nếu câu chuyện này làm bạn thức khuya thêm một chút, mời mình một ly cà phê để mình viết tiếp các tập sau nhé.',
-    links: [],
-    bank: {
-      name: 'SHB · Ngân hàng TMCP Sài Gòn – Hà Nội',
-      number: '0983041223',
-      owner: 'NGUYEN DUC DUNG',
-      note: 'cafe kiem dem'
-    },
-    qr: 'images/qr-cafe-shb.jpg'
-  },
-
   /* ---------- Mùa 2 ---------- */
   season: {
     key: 'kd2',                      // tiền tố khóa lưu trên trình duyệt: kd2_endings, kd2_t1_save…

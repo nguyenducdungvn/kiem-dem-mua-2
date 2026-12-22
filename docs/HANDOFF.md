@@ -14,7 +14,7 @@
 | File | Vai trò |
 |---|---|
 | `index.html` | Một trang cho cả mùa. Không có `?tap` → menu mùa (chọn tập, Mã hồ sơ, giới thiệu…). `?tap=1` → nạp script của tập rồi mở menu tập. Mọi hộp thoại dùng chung |
-| `config.js` | Tác giả, cà phê, góp ý, đăng ký; `season`: khóa lưu `kd2`, danh sách tập (`status: 'open' \| 'soon'`, `scripts`), câu tóm tắt Mã hồ sơ |
+| `config.js` | Tác giả, góp ý, đăng ký; `season`: khóa lưu `kd2`, danh sách tập (`status: 'open' \| 'soon'`, `scripts`), câu tóm tắt Mã hồ sơ |
 | `engine/core.js` | Engine (tách từ `js/engine.js` Mùa 1; v2.0.0 sửa: nút “Sang màn” dùng `proceedTo` để tính hiệu ứng của cảnh mở màn; v2.1.0-alpha.1: tập `status: 'preview'` mở được bằng `?tap=N`, bảng tổng kết không thêm “/max” cho chỉ số có `fmt`): chỉ số đọc từ `STORY.stats`, HUD dựng động, màn đọc từ `STORY.acts`, sổ đo xuyên mùa `STORY.notebook(S)`, mood `STORY.moodOf`, chia sẻ `STORY.meta.share`, tổng kết màn có `recap(S)` và `summary(S)` |
 | `engine/scene3d-kit.js` | Bộ dựng 3D dùng chung (vật liệu, phòng, nhân vật, tablet, đèn pin, vòng lặp). Mỗi tập gọi `Scene3D.register({ views, figures, ambience, torch })` |
 | `engine/audio.js` | Âm thanh WebAudio. Tập 1: `water oar bell crumble splash`, `SFX.setAmbience('river')`. Tập 2: `scale call shutter`, nền `'market'` (tiếng rao xa, tiếng cân) |
